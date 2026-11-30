@@ -50,6 +50,8 @@ cp .env.example .env      # fill in the vault ID, the agent key (ocv_) and your 
 
 ![ask-first demo: deny, then approve, then the verified audit chain](demo.gif)
 
+Video: https://youtu.be/BQZvgrHDoTM
+
 To re-record it: `vhs demo.tape` (needs [VHS](https://github.com/charmbracelet/vhs) and a filled-in `.env`).
 
 ```bash
