@@ -1,0 +1,17 @@
+{
+  "name": "ask-first",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "agent": "node --env-file-if-exists=.env src/agent.ts",
+    "approver": "node --env-file-if-exists=.env src/approver.ts",
+    "audit": "node --env-file-if-exists=.env src/audit.ts",
+    "build": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "smoke": "ONECLAW_SMOKE=1 node --env-file-if-exists=.env --test test/smoke.test.ts"
+  },
+  "dependencies": { "@1claw/sdk": "^0.63.7" },
+  "devDependencies": { "@types/node": "^22.0.0", "typescript": "^5.6.0" }
+}
