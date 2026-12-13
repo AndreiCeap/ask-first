@@ -2,6 +2,8 @@
 
 **An AI agent that has to ask a human before it can read a sensitive secret.** It is built on [1Claw](https://1claw.co).
 
+![ask-first demo: deny, then approve, then the verified audit chain](docs/demo.gif)
+
 The agent wants `prod/db-password`, but it has no policy for it. 1Claw denies the read, so the agent files an approval request and stops. A human approves or denies the request from the terminal:
 
 - **Denied:** the agent exits cleanly and never sees the secret.
@@ -48,11 +50,9 @@ cp .env.example .env      # fill in the vault ID, the agent key (ocv_) and your 
 
 ## Demo
 
-![ask-first demo: deny, then approve, then the verified audit chain](demo.gif)
-
 Video: https://youtu.be/BQZvgrHDoTM
 
-To re-record it: `vhs demo.tape` (needs [VHS](https://github.com/charmbracelet/vhs) and a filled-in `.env`).
+To re-record it: `vhs docs/demo.tape` (needs [VHS](https://github.com/charmbracelet/vhs) and a filled-in `.env`).
 
 ```bash
 npm run agent                                   # 403 -> "approval requested: <id>", exit 2

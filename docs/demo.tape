@@ -1,14 +1,14 @@
-# Records the README demo: vhs demo.tape  ->  demo.gif + demo.mp4
+# Records docs/demo.mp4 + docs/demo.gif from one live run: vhs docs/demo.tape
+Output docs/demo.mp4
+Output docs/demo.gif
+Set Width 1280
+Set Height 720
+Set FontSize 18
+Set Padding 20
+Set TypingSpeed 25ms
 # Uses the real API (about 15 calls). Needs a filled-in .env.
-Output demo.gif
-Output demo.mp4
 
 Set Shell bash
-Set FontSize 15
-Set Width 1400
-Set Height 800
-Set Padding 20
-Set TypingSpeed 35ms
 
 Hide
 Type `export PS1='> ' && clear` Enter
