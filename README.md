@@ -1,6 +1,6 @@
 # ask-first
 
-_Because "trust me, I'm an agent" is not an access policy._
+> **Threat:** an AI agent quietly reads a production secret. **Result:** 403 until a human approves one path for 10 minutes, and every step lands in a hash-chained audit log.
 
 **An AI agent that has to ask a human before it can read a sensitive secret.** It is built on [1Claw](https://1claw.co).
 

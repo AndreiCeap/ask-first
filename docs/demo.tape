@@ -4,8 +4,8 @@ Output docs/demo.gif
 Set Width 1280
 Set Height 720
 Set FontSize 20
-Set Theme "Dracula"
-Set WindowBar Colorful
+Set Theme "TokyoNight"
+Set WindowBar ColorfulRight
 Set Padding 20
 Set TypingSpeed 25ms
 # Uses the real API (about 15 calls). Needs a filled-in .env.
@@ -13,18 +13,18 @@ Set TypingSpeed 25ms
 Set Shell bash
 
 Hide
-Type `export PS1='andrei ~ ' && clear` Enter
+Type `export PS1='[andrei]> ' && clear` Enter
 Show
 
-Type "# ask-first: an agent must ask a human before it reads prod/db-password" Enter
+Type "# THREAT: an AI agent quietly reads prod/db-password. DEFENSE: ask-first + 1Claw approvals" Enter
 Sleep 1s
 
-Type "# 1) The agent tries. 1Claw says 403, so it files an approval request." Enter
+Type "# THREAT: the agent tries anyway. 1Claw: 403. So it files an approval request." Enter
 Type "npm run -s agent" Enter
 Wait@20s
 Sleep 6s
 
-Type "# 2) The human looks, and says no." Enter
+Type "# DEFENSE: a human reviews it, and rejects." Enter
 Type "npm run -s approver -- list" Enter
 Wait@20s
 Sleep 2s
@@ -41,7 +41,7 @@ Wait@20s
 Sleep 6s
 
 Type "clear" Enter
-Type "# 3) The agent asks again. This time the human approves: read-only, that one path, 10 minutes." Enter
+Type "# DEFENSE: second request approved: read-only, that one path, 10 minutes." Enter
 Type "npm run -s agent" Enter
 Wait@20s
 Sleep 2s
@@ -58,7 +58,7 @@ Wait@20s
 Sleep 6s
 
 Type "clear" Enter
-Type "# 4) The receipt: the audit log, and its hash chain verified." Enter
+Type "# RESULT: every step in the audit log, hash chain verified." Enter
 Type "npm run -s audit -- 10" Enter
 Wait@30s
 Sleep 8s
