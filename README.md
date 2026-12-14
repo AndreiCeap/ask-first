@@ -1,5 +1,7 @@
 # ask-first
 
+_Because "trust me, I'm an agent" is not an access policy._
+
 **An AI agent that has to ask a human before it can read a sensitive secret.** It is built on [1Claw](https://1claw.co).
 
 ![ask-first demo: deny, then approve, then the verified audit chain](docs/demo.gif)

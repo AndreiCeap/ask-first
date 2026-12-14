@@ -3,7 +3,9 @@ Output docs/demo.mp4
 Output docs/demo.gif
 Set Width 1280
 Set Height 720
-Set FontSize 18
+Set FontSize 20
+Set Theme "Dracula"
+Set WindowBar Colorful
 Set Padding 20
 Set TypingSpeed 25ms
 # Uses the real API (about 15 calls). Needs a filled-in .env.
@@ -11,7 +13,7 @@ Set TypingSpeed 25ms
 Set Shell bash
 
 Hide
-Type `export PS1='> ' && clear` Enter
+Type `export PS1='andrei ~ ' && clear` Enter
 Show
 
 Type "# ask-first: an agent must ask a human before it reads prod/db-password" Enter
